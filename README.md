@@ -271,7 +271,6 @@ flowchart LR
 | **The Machine Learning Process A-Z** | 365 Data Science | [✅ Verify online](https://learn.365datascience.com/certificates/CC-398AFE4E2C/) |
 | **Intro to LLMs** | 365 Data Science | [✅ Verify online](https://learn.365datascience.com/certificates/CC-88D2E5C1C5/) |
 | **THE FULL-STACK JAVASCRIPT BOOTCAMP** | GOMYCODE | [✅ Verify online](https://diploma.gomycode.com/?id=3875ec2238fed556f) |
-| **Full Stack Development Track** | Udacity | [✅ Verify online](www.udacity.com/certificate/e/f5f9b676-9c32-11ea-a8ac-d3f195620fcb) |
 
 <!-- Optional: show badge images next to the links
 <img src="certificates/oci-generative-ai-badge.png" width="140" alt="OCI Generative AI Professional"/>
