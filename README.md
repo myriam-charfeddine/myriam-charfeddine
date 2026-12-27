@@ -60,8 +60,6 @@ AI Engineer specializing in **Computer Vision** and **Generative AI**, with hand
 
 ### ⚽ AI-Powered Soccer Video Analytics System
 
-A real-time computer vision system for soccer analysis: player detection, tracking and automatic team classification.
-
 <!-- 🎬 DEMO: see "How to add your media" at the bottom of this file -->
 <!-- Option A (best): GIF preview, autoplays in the README -->
 <!-- ![Soccer analytics demo](assets/soccer-demo.gif) -->
@@ -108,13 +106,6 @@ flowchart LR
 | Action recognition (V-JEPA prototype) | **85% accuracy** |
 | Delivery | Served via **FastAPI** endpoints |
  
-**Highlights**
-- Architected an end-to-end pipeline integrating **player detection, tracking and team classification**
-- Detection with **D-FINE (mAP 0.70)**, tracking with **Norfair + ReID** for high-occlusion scenarios
-- **Team classification** with K-Means on jersey embeddings, plus a **human-in-the-loop** correction workflow
-- Optimized the full pipeline, cutting **inference time by 25%**
-- Exposed through **FastAPI** endpoints; prototyped **action recognition with V-JEPA (85% accuracy)**
-
 **Tools:** `Python` `PyTorch` `OpenCV` `Norfair` `Torchreid` `V-JEPA2` `SoccerNet` `D-FINE` `FastAPI` `Git` `Docker`
 
 <br>
@@ -156,8 +147,6 @@ flowchart LR
 | Malformed / invalid structured responses | **Near-zero** with schema validation and JSON repair |
 | Retrieval scope | Semantic search across **large legal document corpora** (FAISS) |
 | Modularity | Each agent independently scalable and testable |
- 
-<!-- Add if measured: training dataset size, retrieval hit rate / recall@k, answer accuracy vs. the base model, latency per query, malformed-output rate before vs. after validation -->
  
 **Tools:** `Python` `Hugging Face` `Unsloth` `LoRA` `Qwen` `Gemini API` `FAISS` `LangChain` `LangGraph`
 
@@ -279,6 +268,10 @@ flowchart LR
 |---|---|---|
 | **Oracle Cloud Infrastructure 2025 Certified Generative AI Professional** | Oracle | [✅ Verify online](https://catalog-education.oracle.com/ords/certview/sharebadge?id=9A0ED15F5DF7EDF0A432E8FCB7793FBB9120204F529227C516A8A5E09AF75179) |
 | **Oracle Cloud Infrastructure 2025 Certified AI Foundations Associate** | Oracle | [✅ Verify online](https://catalog-education.oracle.com/ords/certview/sharebadge?id=55727A870611419824166774E915FB81A89C02062FAC813A27ACFD084BFF9563) |
+| **The Machine Learning Process A-Z** | 365 Data Science | [✅ Verify online](https://learn.365datascience.com/certificates/CC-398AFE4E2C/) |
+| **Intro to LLMs** | 365 Data Science | [✅ Verify online](https://learn.365datascience.com/certificates/CC-88D2E5C1C5/) |
+| **THE FULL-STACK JAVASCRIPT BOOTCAMP** | GOMYCODE | [✅ Verify online](https://diploma.gomycode.com/?id=3875ec2238fed556f) |
+| **Full Stack Development Track** | Udacity | [✅ Verify online](www.udacity.com/certificate/e/f5f9b676-9c32-11ea-a8ac-d3f195620fcb) |
 
 <!-- Optional: show badge images next to the links
 <img src="certificates/oci-generative-ai-badge.png" width="140" alt="OCI Generative AI Professional"/>
